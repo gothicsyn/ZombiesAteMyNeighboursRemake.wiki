@@ -14,3 +14,4 @@ There are various items that the players can pick up along the way. These includ
 
 The mad scientist Dr. Tongue has created a wide variety of monsters within the bowels of his castle and has unleashed them on nearby suburban areas, terrorizing its inhabitants. Two teenage friends, Zeke and Julie, having witnessed the attack of said monsters, arm themselves with a great deal of unconventional weaponry and items to combat them and save their neighbors from certain death. Ultimately, they will come face to face with Dr. Tongue himself and defeat him to put an end to his plans.
 
+[Data Source](https://en.wikipedia.org/wiki/Zombies_Ate_My_Neighbors)
