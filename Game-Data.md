@@ -3,6 +3,28 @@
 
 ### Julie
 
+Neighbours
+
+Teacher
+
+Dog
+
+Cheerleader
+
+Pool Man
+
+Baby
+
+Soldier
+
+Archeologist
+
+Tourists
+
+Trampoline Girl
+
+BBQ Guy
+
 # Enemies
 
 Axe Baby
