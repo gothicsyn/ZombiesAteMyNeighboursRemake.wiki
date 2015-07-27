@@ -63,3 +63,6 @@ Flamethrower
 Health Kit  
 Pandoras Box  
 Clown Decoy
+
+
+[Source 1- List or weapon names and data on them](http://www.gamefaqs.com/snes/563219-zombies-ate-my-neighbors/faqs/38090)
