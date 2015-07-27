@@ -3,63 +3,62 @@
 
 ### Julie
 
-Neighbours
-Teacher
-Dog
-Cheerleader
-Pool Man
-Baby
-Soldier
-Archaeologist
-Tourists
-Trampoline Girl
+Neighbours  
+Teacher  
+Dog  
+Cheerleader  
+Pool Man  
+Baby  
+Soldier  
+Archaeologist  
+Tourists  
+Trampoline Girl  
 BBQ Guy
 
 # Enemies
 
-Axe Baby
-Boogeyman
-Dr. Tongue
-Flying Saucer
-Football Player
-Frankenstein
-Giant Ant
-Giant Baby
-Giant Spider
-Kelly Flock
-Martians
-Mummy
-Mushroom Men
-Mutant Plant
-Pod Plant
-Red Blob
-Snakeoid
-Squidmen
-Stanley Decker (Axe)
-Stanley Decker (Chainsaw)
-Tentacle
-Vlad Belmont The Vampire
-Werewolf
+Axe Baby  
+Boogeyman  
+Dr. Tongue  
+Flying Saucer  
+Football Player  
+Frankenstein  
+Giant Ant  
+Giant Baby  
+Giant Spider  
+Kelly Flock  
+Martians  
+Mummy  
+Mushroom Men  
+Mutant Plant  
+Pod Plant  
+Red Blob  
+Snakeoid  
+Squidmen  
+Stanley Decker (Axe)  
+Stanley Decker (Chainsaw)  
+Tentacle  
+Vlad Belmont The Vampire  
+Werewolf  
 Zombie
 
 # Weapons
 
-Water Gun
-Fire Extinguisher
-Alien Bubble Gun
-Weed Whacker
-Ancient Artifact
-Bazooka
-Soda Cans
-Tomatoes
-Popsicle
-Dishes
-Silverware
+Water Gun  
+Fire Extinguisher  
+Alien Bubble Gun  
+Weed Whacker  
+Ancient Artifact  
+Bazooka  
+Soda Cans  
+Tomatoes  
+Popsicle  
+Dishes  
+Silverware  
 Footballs
-
 
 # Consumables
 
-Health Kit
-Pandoras Box
+Health Kit  
+Pandoras Box  
 Clown Decoy
