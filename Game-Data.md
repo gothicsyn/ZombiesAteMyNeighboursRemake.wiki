@@ -56,6 +56,7 @@ Popsicle
 Dishes  
 Silverware  
 Footballs
+Flamethrower
 
 # Consumables
 
