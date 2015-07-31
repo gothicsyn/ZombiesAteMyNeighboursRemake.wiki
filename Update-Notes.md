@@ -22,8 +22,21 @@ Added : Effects to Main Menu
 Added : Audio to Main Menu  
 Updated : Main Menu Controls
 
+## VERSION 0.1b5 -- 29.07.15
+
+Added : Pickup Placeholders  
+Added : Weapon Mount Point  
+Added : Collectible Placeholders  
+Fixed : Geometric issues, this includes been able to walk through various geometry  
+Updated : Input Manager Controls, the camera system now behaves corrctly, still need to correct Y Axis damping  
+Updated : Camera positioning, this will need further refinement during development  
+Updated : Menu Controls -- The Level Select, Options and Load Game Frameworks are now in place  
+Updated : Fonts and colours  
+Updated : Skyboxes of the first level, also added a fog based rendering effect
+
+
 ### KNOWN ISSUES
 
 Issue : It may be possible to pass through certain geometry due to missing colliders  
-Issue : Player may fall through terrain
+Issue : Player may fall through terrain  
 Issue : Player can get stuck beneath water surfaces
