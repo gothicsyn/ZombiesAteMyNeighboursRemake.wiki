@@ -1,28 +1,28 @@
-## VERSION 0.1b1 -- 26.07.15
+### VERSION 0.1b1 -- 26.07.15
 
 Added : Assembly of First Level Geometry  
 Added : Custom Camera Script Using TVL's Original Camera System  
 Added : Basic Water Effects
 
-## VERSION 0.1b2 -- 26.07.15
+### VERSION 0.1b2 -- 26.07.15
 
 Added : Analytics [This is currently for interest and test purposes only no personal data is collected or transmitted]  
 Added : Basic Main Menu
 
-## Version 0.1b3 -- 27.07.15
+### Version 0.1b3 -- 27.07.15
 
 Added : Last of the level geometry for Level 1  
 Updated : Main Menu  
 Updated : Camera and culling details
 
 
-## VERSION 0.1b4 27.07.15
+### VERSION 0.1b4 27.07.15
 
 Added : Effects to Main Menu  
 Added : Audio to Main Menu  
 Updated : Main Menu Controls
 
-## VERSION 0.1b5 -- 29.07.15
+### VERSION 0.1b5 -- 29.07.15
 
 Added : Pickup Placeholders  
 Added : Weapon Mount Point  
@@ -33,6 +33,15 @@ Updated : Camera positioning, this will need further refinement during developme
 Updated : Menu Controls -- The Level Select, Options and Load Game Frameworks are now in place  
 Updated : Fonts and colours  
 Updated : Skyboxes of the first level, also added a fog based rendering effect
+
+### VERSION 0.1b6 -- 02.08.15
+
+Added : The ability to shoot  
+Added : SFX to shooting  
+Added : Mock UI to show placing of the User Interfact this is NOT functional right now!!  
+Added : New menu artwork and title image  
+Added : Placeholder Cheerleader (Yes I'm aware this is Juliet, I plan to swap her out later but she is the only model I could find for testing purposes)  
+Fixed : Issue with an enemy renderer still using Unitys legacy shader creating a "transparent" effect
 
 
 ### KNOWN ISSUES
