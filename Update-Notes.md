@@ -41,7 +41,8 @@ Added : SFX to shooting
 Added : Mock UI to show placing of the User Interfact this is NOT functional right now!!  
 Added : New menu artwork and title image  
 Added : Placeholder Cheerleader (Yes I'm aware this is Juliet, I plan to swap her out later but she is the only model I could find for testing purposes)  
-Fixed : Issue with an enemy renderer still using Unitys legacy shader creating a "transparent" effect
+Fixed : Issue with an enemy renderer still using Unitys legacy shader creating a "transparent" effect  
+Fixed : GUI not resizing based on screen, this was an incorrect setting and has now been fixed
 
 
 ### KNOWN ISSUES
